@@ -1,0 +1,90 @@
+/* Write your CSS code here */
+.home-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: auto;
+  padding-top: 10px;
+  padding-bottom: 50px;
+  width: 90%;
+  max-width: 1110px;
+}
+.home-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.home-heading {
+  font-family: Roboto;
+  font-size: 36px;
+  font-weight: bold;
+  margin-top: 0px;
+  color: #1e293b;
+  text-align: center;
+}
+
+.home-mobile-img {
+  width: 286px;
+}
+
+.home-description {
+  font-family: Roboto;
+  font-size: 15px;
+  font-weight: 500;
+  margin-top: 36px;
+  color: #64748b;
+  line-height: 25px;
+  margin-bottom: 0px;
+  text-align: center;
+}
+.home-desktop-img {
+  width: 50%;
+  max-width: 450px;
+  margin-left: 85px;
+}
+.shop-now-button {
+  font-family: Roboto;
+  color: #ffffff;
+  background-color: #0967d2;
+  width: 60%;
+  font-size: 15px;
+  font-weight: 500;
+  border: none;
+  border-radius: 5px;
+  padding-top: 12px;
+  padding-bottom: 12px;
+  margin-top: 20px;
+  cursor: pointer;
+  outline: none;
+}
+
+@media screen and (min-width: 768px) {
+  .home-container {
+    flex-direction: row;
+    justify-content: space-between;
+    padding-top: 50px;
+  }
+  .home-content {
+    align-items: flex-start;
+  }
+  .home-heading {
+    font-size: 50px;
+    text-align: left;
+  }
+  .home-mobile-img {
+    display: none;
+  }
+  .home-description {
+    font-size: 18px;
+    margin-top: 0px;
+    text-align: left;
+  }
+  .home-desktop-img {
+    display: none;
+  }
+  .shop-now-button {
+    width: 150px;
+    font-size: 16px;
+  }
+}

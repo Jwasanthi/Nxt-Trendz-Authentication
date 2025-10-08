@@ -1,0 +1,119 @@
+/* Write your CSS code here */
+.nav-header {
+  display: flex;
+  justify-content: space-around;
+}
+.nav-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 90%;
+  max-width: 1110px;
+  padding-top: 25px;
+  padding-bottom: 25px;
+  padding-left: 15px;
+}
+.navbar-mobile-view-container {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+.website-logo {
+  width: 120px;
+}
+.navbar-mobile-btn {
+  border: none;
+  padding: 0px;
+  background: transparent;
+  cursor: pointer;
+  outline: none;
+}
+
+.nav-menu {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+  align-self: flex-end;
+  flex: 1;
+  list-style-type: none;
+  margin-top: 0px;
+  margin-bottom: 0px;
+}
+.nav-menu-items {
+  font-family: Roboto;
+  font-weight: 500;
+  font-size: 15px;
+  margin: 10px;
+  color: #475569;
+}
+.logout-desktop-btn {
+  font-family: Roboto;
+  font-weight: 500;
+  font-size: 10px;
+  padding: 8px 16px;
+  background-color: #0967d2;
+  color: #ffffff;
+  border: none;
+  border-radius: 5px;
+  margin-left: 15px;
+  cursor: pointer;
+  outline: none;
+}
+.nav-menu-mobile {
+  width: 100%;
+}
+.nav-menu-list-items {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  height: 70px;
+  background-color: #e6f6ff;
+  flex: 1;
+  list-style-type: none;
+  margin-top: 0px;
+  margin-bottom: 0px;
+  padding: 0px;
+}
+.nav-menu-item-mobile {
+  margin: 0px;
+  cursor: pointer;
+}
+.navbar-logos {
+  width: 24px;
+}
+
+@media screen and (min-width: 768px) {
+  .navbar-mobile-view-container {
+    display: none;
+  }
+  .website-logo {
+    width: 170px;
+  }
+  .nav-menu-mobile {
+    display: none;
+  }
+  .navbar-mobile-btn {
+    display: none;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .nav-header {
+    flex-direction: column;
+  }
+  .navbar-larger-view-container {
+    display: none;
+  }
+  .nav-content {
+    flex-direction: column;
+    width: 100%;
+    padding-right: 15px;
+  }
+  .nav-menu {
+    display: none;
+  }
+  .logout-desktop-btn {
+    display: none;
+  }
+}
